@@ -1,0 +1,163 @@
+{
+  "name": "meus-plugins",
+  "owner": {
+    "name": "Uso pessoal"
+  },
+  "plugins": [
+    {
+      "name": "unity",
+      "source": "./plugins/unity",
+      "description": "Unity's official plugin for coding agents, with curated skills for game development, monetization, and performance optimization."
+    },
+    {
+      "name": "discord",
+      "source": "./plugins/discord",
+      "description": "Discord channel for Claude Code — messaging bridge with built-in access control. Manage pairing, allowlists, and policy via /discord:access."
+    },
+    {
+      "name": "data",
+      "source": "./plugins/data",
+      "description": "Write SQL, explore datasets, and generate insights faster. Build visualizations and dashboards, and turn raw data into clear stories for stakeholders."
+    },
+    {
+      "name": "productivity",
+      "source": "./plugins/productivity",
+      "description": "Manage tasks, plan your day, and build up memory of important context about your work. Syncs with your calendar, email, and chat to keep everything organized and on track."
+    },
+    {
+      "name": "frontend-design",
+      "source": "./plugins/frontend-design",
+      "description": "Frontend design skill for UI/UX implementation"
+    },
+    {
+      "name": "engineering",
+      "source": "./plugins/engineering",
+      "description": "Streamline engineering workflows — standups, code review, architecture decisions, incident response, and technical documentation. Works with your existing tools or standalone."
+    },
+    {
+      "name": "obsidian-notes",
+      "source": "./plugins/obsidian-notes",
+      "description": "Reads, writes and maintains markdown so it works as an Obsidian vault and still renders on GitHub and in VS Code: a lint for broken and ambiguous links, orphans, duplicate basenames, missing index fil"
+    },
+    {
+      "name": "sp-global",
+      "source": "./plugins/sp-global",
+      "description": "S&P Global - Financial data and analytics skills including company tearsheets, earnings previews, and transaction summaries"
+    },
+    {
+      "name": "canva",
+      "source": "./plugins/canva",
+      "description": "Create, edit, review, resize, and brand-check Canva designs with the Canva MCP server."
+    },
+    {
+      "name": "skill-creator",
+      "source": "./plugins/skill-creator",
+      "description": "Create new skills, improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, update or optimize an existing skill, run evals to test a skill, or bench"
+    },
+    {
+      "name": "daloopa",
+      "source": "./plugins/daloopa",
+      "description": "Financial analysis skills powered by Daloopa's institutional-grade data"
+    },
+    {
+      "name": "bigdata-com",
+      "source": "./plugins/bigdata-com",
+      "description": "Financial research on companies, sectors, countries and markets with Bigdata.com data: market wraps and watchlist checks, company briefs and why a stock moved, earnings previews and reviews, deep dive"
+    },
+    {
+      "name": "code-review",
+      "source": "./plugins/code-review",
+      "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring"
+    },
+    {
+      "name": "superpowers",
+      "source": "./plugins/superpowers",
+      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques"
+    },
+    {
+      "name": "finance",
+      "source": "./plugins/finance",
+      "description": "Streamline finance and accounting workflows, from journal entries and reconciliation to financial statements and variance analysis. Speed up audit prep, month-end close, and keeping your books clean."
+    },
+    {
+      "name": "meshy-3d-agent",
+      "source": "./plugins/meshy-3d-agent",
+      "description": "Generate 3D models, textures, and images, rig and animate characters, and prepare models for 3D printing with the Meshy AI API."
+    },
+    {
+      "name": "feature-dev",
+      "source": "./plugins/feature-dev",
+      "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review"
+    },
+    {
+      "name": "humanizer",
+      "source": "./plugins/humanizer",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says."
+    },
+    {
+      "name": "marketing",
+      "source": "./plugins/marketing",
+      "description": "Create content, plan campaigns, and analyze performance across marketing channels. Maintain brand voice consistency, track competitors, and report on what's working."
+    },
+    {
+      "name": "obsidian",
+      "source": "./plugins/obsidian",
+      "description": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates."
+    },
+    {
+      "name": "caveman",
+      "source": "./plugins/caveman",
+      "description": "Talk like caveman. Short words, short sentences, no fluff."
+    },
+    {
+      "name": "human-resources",
+      "source": "./plugins/human-resources",
+      "description": "Streamline people operations — recruiting, onboarding, performance reviews, compensation analysis, and policy guidance. Maintain compliance and keep your team running smoothly."
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Accelerate design workflows — critique, design system management, UX writing, accessibility audits, research synthesis, and dev handoff. From exploration to pixel-perfect specs."
+    },
+    {
+      "name": "unreal-engine-skills-for-claude-code",
+      "source": "./plugins/unreal-engine-skills-for-claude-code",
+      "description": "Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal's ToolsetRegistry across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, St"
+    },
+    {
+      "name": "small-business",
+      "source": "./plugins/small-business",
+      "description": "Pre-built small business workflows to help you run and grow your business. Supports a majority of the tools you already use. You approve every step that touches money or customers. Install and then as"
+    },
+    {
+      "name": "cowork-plugin-management",
+      "source": "./plugins/cowork-plugin-management",
+      "description": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works."
+    },
+    {
+      "name": "openai-developers",
+      "source": "./plugins/openai-developers",
+      "description": "Build with OpenAI APIs, Agents SDK, and ChatGPT Apps from Claude Code."
+    },
+    {
+      "name": "postiz",
+      "source": "./plugins/postiz",
+      "description": "Social media automation CLI and MCP server for scheduling posts, managing integrations, uploading media, and tracking analytics across 28+ platforms including X, LinkedIn, LinkedIn Pages, Instagram, F"
+    },
+    {
+      "name": "tema-antigravity",
+      "source": "./plugins/tema-antigravity",
+      "description": "Visual preto com branco e poeira de estrelas, no estilo do Antigravity"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "./plugins/ui-ux-pro-max",
+      "description": "UI/UX design intelligence. Searchable local database with 80 styles, 194 palettes, 74 font pairings, 25 charts, and 23 stacks (React, Next.js, Vue, Nuxt.js, Nuxt UI, Svelte, Astro, SwiftUI, React Nati"
+    },
+    {
+      "name": "minhas-skills",
+      "source": "./plugins/minhas-skills",
+      "description": "Skills avulsas da conta"
+    }
+  ]
+}
